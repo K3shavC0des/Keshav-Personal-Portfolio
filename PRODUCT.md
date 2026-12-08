@@ -48,7 +48,7 @@ Confirmed factual record (source: `Technical_Resume.pdf`, 2026-08-09):
 
 ## Brand Commitments
 
-Name: Keshav Kumar. Links: `github.com/K3shavC0des`, `linkedin.com/in/k2008`, `keshav.avyukta@gmail.com`.
+Name: Keshav Kumar. Links: `github.com/K3shavC0des`, `linkedin.com/in/k2008`, `me@keshav.fyi`.
 
 Assumed (not yet confirmed by the user, flagged on delivery): the phone number on the resume is **omitted** from the public site as a privacy default.
 

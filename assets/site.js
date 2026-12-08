@@ -34,15 +34,9 @@ document.documentElement.classList.add('js');
 
   /* ---------- nav inverts over ink-field regions ---------- */
   const nav = $('#nav'), reg = $('#reg');
-  const inkSecs = [...document.querySelectorAll('.mast,.dark-plate,footer')];
   function navState() {
-    if (nav && inkSecs.length) {
-      const y = 27;
-      nav.classList.toggle('on-ink', inkSecs.some(s => {
-        const r = s.getBoundingClientRect();
-        return r.top <= y && r.bottom >= y;
-      }));
-    }
+    // Theme selection owns navigation color; scrolling only updates progress.
+    if (nav) nav.classList.toggle('on-ink', document.documentElement.dataset.theme === 'dark');
     if (reg) {
       const docH = document.documentElement.scrollHeight - innerHeight;
       reg.style.width = (docH > 0 ? (scrollY / docH) * 100 : 0).toFixed(2) + '%';

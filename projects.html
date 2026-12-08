@@ -1,27 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Projects — Keshav Kumar</title>
 <meta name="description" content="Four projects built end to end: STRAIGHT, QStudy, SwipeHire and Silent Sword.">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/theme-menu.css">
+<script src="assets/theme.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav" id="nav">
+<nav class="nav portfolio-nav on-ink" id="nav" aria-label="Main navigation">
   <div class="in">
-    <a class="me" href="index.html">Keshav Kumar</a>
+    <a class="me" href="https://keshav.fyi/">Keshav Kumar</a>
+    <div class="header-links menu-sky" id="theme-track">
+    <span class="menu-sky-art" aria-hidden="true"><span class="night-stars"></span><span class="day-cloud"></span></span>
     <ul>
-      <li><a class="s hl" href="about.html">About Me</a></li>
-      <li><a class="s" href="research.html">Research</a></li>
-      <li><a class="s" href="projects.html" aria-current="page">Projects</a></li>
-      <li><a class="s" href="archery.html">Archery</a></li>
-      <li><a class="s" href="index.html">Home</a></li>
+      <li><a class="s hl" href="https://portfolio.keshav.fyi/about.html">About Me</a></li>
+      <li><a class="s" href="https://portfolio.keshav.fyi/research.html">Research</a></li>
+      <li><a class="s" href="https://portfolio.keshav.fyi/projects.html" aria-current="page">Projects</a></li>
+      <li><a class="s" href="https://portfolio.keshav.fyi/archery.html">Archery</a></li>
+      <li><a class="s" href="https://keshav.fyi/">Home</a></li>
     </ul>
+    <button class="menu-slider" id="theme" type="button" role="slider" aria-label="Slide to switch appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Dark mode. Slide right to switch to light." aria-describedby="theme-help" hidden>
+      <span class="slider-orb" aria-hidden="true"><span class="moon-craters"></span></span>
+    </button>
+    <span id="theme-help" class="theme-help">Slide at least 65% of the way in either direction, then release to switch themes. Use arrow keys or press Enter.</span>
+
+
+    </div>
   </div>
-  <i class="reg" id="reg"></i>
+
+  <span class="reg" id="reg" aria-hidden="true"></span>
 </nav>
 
 <header class="phead" id="main">
@@ -140,19 +153,19 @@
 </section>
 
 
-<footer>
+<footer class="portfolio-footer">
   <div class="in">
     <div class="colo-grid">
       <div><h2 class="rv">Looking for SWE internships and research work in AI/ML.</h2></div>
-      <div class="contact rv d1">
-        <a href="media/Keshav-Kumar-Resume.pdf" target="_blank" rel="noopener"><span>Resume</span><span>PDF &rarr;</span></a>
-        <a href="mailto:keshav.avyukta@gmail.com"><span>Email</span><span>keshav.avyukta@gmail.com</span></a>
+      <div class="contact portfolio-contact rv d1">
+        <a href="https://drive.google.com/file/d/1ZjctZd8U-BOzhjGeRop--DKCCiBIO60w/view" target="_blank" rel="noopener"><span>Resume</span><span>PDF &rarr;</span></a>
+        <a href="mailto:me@keshav.fyi"><span>Email</span><span>me@keshav.fyi</span></a>
         <a href="https://github.com/K3shavC0des" rel="noopener"><span>GitHub</span><span>K3shavC0des</span></a>
         <a href="https://linkedin.com/in/k2008" rel="noopener"><span>LinkedIn</span><span>in/k2008</span></a>
       </div>
     </div>
     <nav class="fnav" aria-label="Footer">
-      <a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a>
+      <a href="https://keshav.fyi/">Home</a><a href="about.html">About</a><a href="research.html">Research</a>
       <a href="projects.html">Projects</a><a href="archery.html">Archery</a>
     </nav>
   </div>
