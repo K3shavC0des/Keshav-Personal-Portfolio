@@ -38,7 +38,7 @@
 <header class="phead" id="main">
   <div class="in">
     <p class="fig">FIG. 11 — PROJECTS</p>
-    <h1>Four Systems, built end to end.</h1>
+    <h1>Five systems, built end to end.</h1>
     <p>Each one shipped, broke somewhere real, and taught me something I couldn't have read. The
       part worth reading is <em>hardest part</em>. That's where the actual engineering was.</p>
   </div>
@@ -47,6 +47,35 @@
 <section>
   <div class="wrap">
     <div class="proj">
+      <article class="rv" id="sarview">
+        <div class="side"><span class="nm">SARVIEW</span><span class="yr">NASA Space Apps Challenge<br>Ottawa · November 2026</span></div>
+        <div>
+          <h3>Satellite radar insights for smarter field checks</h3>
+          <dl>
+            <div><dt>Problem</dt><dd>Farmers and crop advisers need to decide where to inspect
+              possible surface drying first. Satellite measurements can help, but the dates,
+              quality flags, and missing evidence matter as much as the values on a map.</dd></div>
+            <div><dt>What I built</dt><dd>A prototype developed with a team: a Python processing
+              pipeline, Node.js ranking APIs, and a MapLibre dashboard. It compares soil-moisture
+              observations and makes acquisition dates, source details, and unavailable evidence
+              visible so users can prioritize field checks.</dd></div>
+            <div><dt>Hardest part</dt><dd>Making two satellite passes comparable. Change estimates
+              need <b>matching, quality-screened pixels</b>; synthetic examples and unavailable
+              inputs must stay separate from observed measurements. The interface has to expose
+              those limits instead of turning missing evidence into a confident recommendation.</dd></div>
+            <div><dt>My part</dt><dd>Built the Python pipeline that matched two satellite passes
+              per city and exported <b>21,917 quality-screened soil-moisture cells</b>. Co-developed
+              the Node.js ranking APIs and MapLibre dashboard, integrated NASA POWER weather data
+              for four cities, and deployed the prototype on GitHub Pages.</dd></div>
+          </dl>
+          <p class="tech"><span>Python</span><span>NumPy</span><span>h5py</span><span>Node.js</span><span>JavaScript</span><span>MapLibre GL JS</span><span>NASA POWER</span><span>GitHub Pages</span></p>
+          <div class="links">
+            <a class="lnk" href="https://k3shavc0des.github.io/KMAHackathonProject/" rel="noopener">LIVE DEMO</a>
+            <a class="lnk" href="https://github.com/K3shavC0des/KMAHackathonProject" rel="noopener">SOURCE ON GITHUB</a>
+          </div>
+        </div>
+      </article>
+
       <article class="rv">
         <div class="side"><span class="nm">STRAIGHT</span><span class="yr">2025</span></div>
         <div>
