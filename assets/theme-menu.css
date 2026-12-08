@@ -104,3 +104,9 @@ html[data-theme].is-theme-dragging{--paper:var(--bg);--plate:var(--surface);--in
 :root[data-theme=light] .portfolio-nav .me{color:#0e1319}
 .portfolio-nav .menu-slider{font:inherit}
 @media(max-width:720px){body{padding-top:0}.phead{padding-top:calc(101px + clamp(48px,8vh,96px))}.mast{padding-top:calc(101px + var(--gut))}}
+
+/* Shared identity styling: larger, bold name with theme-appropriate contrast. */
+.portfolio-nav .me{font-size:clamp(20px,2vw,24px);font-weight:800;letter-spacing:-.035em}
+:root[data-theme=dark] .portfolio-nav .me{color:#fff}
+:root[data-theme=light] .portfolio-nav .me{color:#0e1319}
+html[data-theme].is-theme-dragging .portfolio-nav .me{color:var(--ink)}
