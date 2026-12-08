@@ -123,3 +123,9 @@ html[data-theme].is-theme-dragging .portfolio-nav .me .name-accent{color:var(--b
 
 /* Align navigation to the portfolio's reading column. */
 .portfolio-nav .in{width:calc(100% - 2 * var(--gut));max-width:1180px;padding-left:0;padding-right:0}
+
+/* Header identity removed: keep just the navigation and slider in one row. */
+.portfolio-nav .in{justify-content:flex-end}
+@media(max-width:720px){.portfolio-nav .in{height:54px;min-height:54px;padding-top:0;padding-bottom:0}}
+
+@media(max-width:720px){.phead{padding-top:calc(54px + clamp(48px,8vh,96px))}.mast{padding-top:calc(var(--gut) + 34px)}html{scroll-padding-top:74px}}
