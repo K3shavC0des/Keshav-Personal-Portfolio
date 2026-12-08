@@ -131,3 +131,10 @@ html[data-theme].is-theme-dragging .portfolio-nav .me .name-accent{color:var(--b
 
 /* Hide obsolete help markup if a browser mixes an older page with new styles. */
 .portfolio-nav .theme-help,#theme-help{display:none!important}
+
+/* Subtle gold edges and shading tie Skills to the other portfolio sections. */
+.skills{background:color-mix(in srgb,var(--gold-ink) 20%,var(--rule));border-color:color-mix(in srgb,var(--gold-ink) 25%,var(--rule))}
+.skills>div{position:relative;background:color-mix(in srgb,var(--gold-ink) 2%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold-ink),transparent 85%);transition:background .2s,box-shadow .2s}
+.skills>div::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:color-mix(in srgb,var(--gold-ink),transparent 65%)}
+.skills>div:hover,.skills>div:focus-within{background:color-mix(in srgb,var(--gold-ink) 6%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold-ink),transparent 55%)}
+@media(prefers-reduced-motion:reduce){.skills>div{transition:none}}
