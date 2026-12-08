@@ -128,3 +128,6 @@ html[data-theme].is-theme-dragging .portfolio-nav .me .name-accent{color:var(--b
 @media(max-width:720px){.portfolio-nav .in{height:54px;min-height:54px;padding-top:0;padding-bottom:0}}
 
 @media(max-width:720px){.phead{padding-top:calc(54px + clamp(48px,8vh,96px))}.mast{padding-top:calc(var(--gut) + 34px)}html{scroll-padding-top:74px}}
+
+/* Hide obsolete help markup if a browser mixes an older page with new styles. */
+.portfolio-nav .theme-help,#theme-help{display:none!important}
