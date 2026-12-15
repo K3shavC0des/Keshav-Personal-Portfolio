@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="light dark">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Keshav Kumar</title>
 <meta name="description" content="Computing student at Queen's University. Python, AI and machine learning. Co-author of STRAIGHT, accepted as a poster at ACM UIST.">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/theme-menu.css?v=a1514798d8ea">
-<script src="assets/theme.js?v=d5a1bf297b13" defer></script>
+<script src="assets/responsive-review.js?v=aa10d471e908" defer></script>
 <!--
   THESIS: One person is both the athlete and the instrument that measures him.
   Computer science leads; archery is the evidence under it.
@@ -19,31 +19,11 @@
   data, headline and thesis left. Scroll draws the bow.
   FORM: Conference poster, candidate 4 of 7, processional scroll. Seed 2fcedea6.
 -->
-</head>
+<link rel="stylesheet" href="assets/responsive-review.css?v=5cb1c06c184d"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav portfolio-nav on-ink" id="nav" aria-label="Main navigation">
-  <div class="in">
-    <div class="header-links menu-sky" id="theme-track">
-    <span class="menu-sky-art" aria-hidden="true"><span class="night-stars"></span><span class="day-cloud"></span></span>
-    <ul>
-      <li><a class="s hl" href="https://portfolio.keshav.fyi/about.html">About Me</a></li>
-      <li><a class="s" href="https://portfolio.keshav.fyi/research.html">Research</a></li>
-      <li><a class="s" href="https://portfolio.keshav.fyi/projects.html">Projects</a></li>
-      <li><a class="s" href="https://portfolio.keshav.fyi/archery.html">Archery</a></li>
-      <li><a class="s" href="https://www.keshav.fyi/">Home</a></li>
-    </ul>
-    <button class="menu-slider" id="theme" type="button" role="slider" aria-label="Slide to switch appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Dark mode. Slide right to switch to light." hidden>
-      <span class="slider-orb" aria-hidden="true"><span class="moon-craters"></span></span>
-    </button>
-
-
-    </div>
-  </div>
-
-  <span class="reg" id="reg" aria-hidden="true"></span>
-</nav>
+<header class="review-header" id="nav"><div class="review-bar"><a class="review-brand" href="https://www.keshav.fyi/">keshav<span>.fyi</span></a><button class="review-menu" type="button" aria-expanded="false" aria-controls="review-links">Menu</button><nav class="review-links" id="review-links" aria-label="Main navigation"><a href="https://www.keshav.fyi/">Home</a><a href="https://apps.keshav.fyi/">Apps</a><a href="https://portfolio.keshav.fyi/projects.html">Projects</a><a href="https://portfolio.keshav.fyi/research.html">Research</a><a href="https://portfolio.keshav.fyi/about.html">About</a><a href="https://portfolio.keshav.fyi/archery.html">Archery</a></nav><button class="review-theme" id="theme" type="button" aria-label="Switch appearance">Light mode</button></div><span class="reg" id="reg" aria-hidden="true"></span></header>
 
 <div class="mast-outer" id="main">
 <header class="mast">
@@ -53,34 +33,18 @@
     <span>Kingston, Ontario, Canada</span>
   </div>
   <div class="mast-mid">
-    <h1>I build systems that measure people.</h1>
-    <p class="thesis">Computing student at Queen's. I write mostly <b>Python</b>, I'm going deep on
-      <b>AI and machine learning</b>, and my first research subject was my own sport.</p>
+    <h1>Software, research.<br><span class="heading-accent">Built from real questions.</span></h1>
+    <p class="thesis">I’m Keshav, a Computing student at Queen’s University. I build with Python and JavaScript, from satellite-data tools to AI-assisted archery research.</p><div class="review-actions"><a class="review-action" href="https://apps.keshav.fyi/">Try the applications</a><a class="review-action alt" href="projects.html">Explore my projects</a><a class="review-action alt" href="https://drive.google.com/file/d/1ZjctZd8U-BOzhjGeRop--DKCCiBIO60w/view">Résumé</a></div>
   </div>
   <div class="mast-bot">
     <p class="cap"><b>FIG. 00</b> — One shot, 60 frames, held in depth. Pose keypoints recovered
-      from my own archery footage. Scroll to draw the bow.</p>
+      from my own archery footage. Explore the research behind the motion.</p>
     <p class="scrollcue">Scroll <span>&darr;</span></p>
   </div>
 </header>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="head"><h2>Here I am</h2><span class="wt"></span><span class="fig">FIG. 01</span></div>
-    <p class="lede rv">I'm a Computing student at Queen's University in Kingston, Ontario, Canada, on
-      the Arts and Science Scholarship. I work mostly in <b>Python</b>, and what I care about is
-      <b>AI and machine learning</b>, specifically the part where a model has to make sense of
-      messy real-world signal rather than a clean dataset.</p>
-    <p class="lede rv d1">That problem and mindset started years ago with Archery. I shot competitively for years and coach now,
-      which means a lot of evenings spent watching video and telling people what to change. So I
-      worked on <b>STRAIGHT</b>, an <b>AI and ML-based system</b> that reads a practice clip,
-      measures how consistently form is reproduced across shots, and returns coaching feedback in
-      language a coach would use. It was <b>accepted as a poster at ACM UIST</b>.</p>
-    <p class="lede rv d1">I'm looking for software engineering internships and research positions,
-      and I want to keep pushing further into ML: more depth, and more people to build it with.</p>
-  </div>
-</section>
+<section aria-labelledby="selected-work"><div class="wrap"><div class="head"><h2 id="selected-work">Selected work</h2></div><div class="review-work"><a href="https://sarview.apps.keshav.fyi/"><span class="work-type">LIVE APPLICATION</span><h3>SARView</h3><p>Satellite soil-moisture observations, mapped with their evidence and limitations.</p><span class="work-tech">Python · Node.js · MapLibre</span><strong>Launch the prototype</strong></a><a href="research.html"><span class="work-type">RESEARCH</span><h3>STRAIGHT</h3><p>Pose analysis and AI-assisted coaching feedback for competitive archery.</p><span class="work-tech">Python · MMPose · Machine learning</span><strong>Explore the research</strong></a><a href="projects.html"><span class="work-type">FULL-STACK PROJECT</span><h3>QStudy</h3><p>Course-based study-group discovery and membership for university students.</p><span class="work-tech">Flask · React · SQLAlchemy</span><strong>Read the project details</strong></a></div></div></section>
 
 <figure class="photoband">
   <img src="media/img/draw.webp" width="1800" height="1206" loading="lazy" decoding="async"
@@ -91,7 +55,7 @@
 
 <section>
   <div class="wrap">
-    <div class="head"><h2>Deeper Insight about me</h2><span class="wt"></span><span class="fig">FIG. 02</span></div>
+    <div class="head"><h2>Explore the work</h2><span class="wt"></span><span class="fig">FIG. 02</span></div>
     <div class="routes">
       <a class="rv" href="research.html">
         <span class="n">01</span>
@@ -125,7 +89,7 @@
 <footer class="portfolio-footer">
   <div class="in">
     <div class="colo-grid">
-      <div><h2 class="rv">Looking for SWE internships and research work in AI/ML.</h2></div>
+      <div><h2 class="review-footer-callout">Open to software engineering internships and <span>AI/ML research.</span></h2></div>
       <div class="contact portfolio-contact rv d1">
         <a href="https://drive.google.com/file/d/1ZjctZd8U-BOzhjGeRop--DKCCiBIO60w/view" target="_blank" rel="noopener"><span>Resume</span><span>PDF &rarr;</span></a>
         <a href="mailto:me@keshav.fyi"><span>Email</span><span>me@keshav.fyi</span></a>
