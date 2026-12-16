@@ -122,3 +122,7 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 :is(.portfolio-footer,.footer,.sarview-footer){position:relative;border-top:0;margin-top:24px}
 :is(.portfolio-footer,.footer,.sarview-footer)::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 40px));height:1px;background:#344451}
 :root[data-theme=light] :is(.portfolio-footer,.footer,.sarview-footer)::before{background:#dbe1e8}
+
+/* Engraved footer separator: recessed shadow with a fine lower highlight. */
+:is(.portfolio-footer,.footer,.sarview-footer)::before{height:2px;background:linear-gradient(to bottom,#05090e 0 50%,#263340 50% 100%);box-shadow:0 -1px 2px #0002;border-radius:1px}
+:root[data-theme=light] :is(.portfolio-footer,.footer,.sarview-footer)::before{background:linear-gradient(to bottom,#c3cbd4 0 50%,#fff 50% 100%);box-shadow:0 -1px 2px #1525380a}
