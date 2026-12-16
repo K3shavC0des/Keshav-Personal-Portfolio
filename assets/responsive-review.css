@@ -91,3 +91,6 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 .mast .portfolio-tagline{font-size:clamp(10px,2.2vw,13px);width:100%;max-width:none;white-space:nowrap;color:var(--bone)}
 :root[data-theme=light] .mast .portfolio-headline{color:#234edb}
 :root[data-theme=light] .mast .portfolio-tagline{color:var(--ink)}
+
+/* Archery heading wraps only when its available width requires it. */
+.phead h1.archery-heading{max-width:none;white-space:normal}
