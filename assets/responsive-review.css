@@ -111,3 +111,14 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 /* Inner-page dividers follow the text container instead of the viewport. */
 .phead{position:relative;border-bottom:0}
 .phead::after{content:"";display:block;position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 2 * var(--gut)));height:1px;background:var(--rule)}
+
+/* Match the homepage headline sizing, allowing natural wrapping. */
+.mast .portfolio-headline{font-size:clamp(34px,5.1vw,60px);white-space:normal;line-height:1.1;letter-spacing:-.04em}
+@media(min-width:768px){.mast .portfolio-headline{font-size:clamp(40px,4.3vw,60px)}}
+@media(min-width:768px) and (max-height:760px){.mast .portfolio-headline{font-size:46px}}
+@media(max-width:380px){.mast .portfolio-headline{font-size:32px}}
+
+/* Separate the footer with a subtle divider contained within the page edges. */
+:is(.portfolio-footer,.footer,.sarview-footer){position:relative;border-top:0;margin-top:24px}
+:is(.portfolio-footer,.footer,.sarview-footer)::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 40px));height:1px;background:#344451}
+:root[data-theme=light] :is(.portfolio-footer,.footer,.sarview-footer)::before{background:#dbe1e8}
