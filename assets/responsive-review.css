@@ -68,3 +68,6 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 
 /* Clean Skills grid: no blue rules or coloured gutters between blocks. */
 .skills{gap:0;background:transparent;border:0}.skills>div{border:0;box-shadow:none}.skills p strong{font-weight:700;color:var(--ink)}
+
+/* Highlight key technical details using the existing gold palette. */
+.approach-copy .lede b{color:var(--gold-ink);font-weight:650}
