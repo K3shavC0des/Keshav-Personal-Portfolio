@@ -94,3 +94,6 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 
 /* Archery heading wraps only when its available width requires it. */
 .phead h1.archery-heading{max-width:none;white-space:normal}
+
+/* Project heading uses the available width before wrapping. */
+.phead h1.projects-heading{max-width:none;white-space:normal}
