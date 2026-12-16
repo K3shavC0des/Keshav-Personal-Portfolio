@@ -97,3 +97,8 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 
 /* Project heading uses the available width before wrapping. */
 .phead h1.projects-heading{max-width:none;white-space:normal}
+
+/* Give every Experience entry the same gold vertical accent as Projects. */
+.exp article{position:relative}
+.exp article::before{content:"";position:absolute;left:-18px;top:clamp(22px,3vw,34px);bottom:clamp(22px,3vw,34px);width:2px;background:var(--gold-ink);pointer-events:none}
+@media(max-width:600px){.exp article::before{left:-12px}}
