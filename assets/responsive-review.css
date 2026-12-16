@@ -77,3 +77,8 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 .project-actions .project-action{display:inline-flex;flex:0 1 auto;justify-content:flex-start;min-height:44px;padding:0 0 2px;border:0;border-bottom:1px solid var(--gold-ink);border-radius:0;background:transparent;color:var(--ink);font:400 11px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-align:left}
 .project-actions .project-action[href]:hover{background:transparent;text-decoration:none;border-color:var(--gold-ink);opacity:.55}
 .project-actions .project-action:disabled{background:transparent;color:var(--ink-2);border:0;border-bottom:1px dotted var(--rule);cursor:default}
+
+/* Portfolio tagline and photograph follow the main text container. */
+.mast{padding-inline:max(var(--gut),calc((100% - 1180px)/2))}
+.portfolio-tagline{font-size:clamp(18px,4.8vw,26px);font-weight:400;line-height:1.4;letter-spacing:-.02em;margin:0;white-space:nowrap}
+.photoband{width:min(1180px,calc(100% - 2 * var(--gut)));margin-inline:auto}
