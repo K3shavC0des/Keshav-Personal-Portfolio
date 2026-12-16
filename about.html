@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="assets/theme-menu.css?v=a1514798d8ea">
 <script src="assets/responsive-review.js?v=b6b839af6fdc" defer></script>
 
-<link rel="stylesheet" href="assets/responsive-review.css?v=1b49bea5ac6e"><link rel="stylesheet" href="assets/appearance.css?v=95b8e756d21d"><script src="assets/appearance.js?v=790373a5f9ad" defer></script><script src="assets/card-interactions.js?v=6fa0760140a3" defer></script></head>
+<link rel="stylesheet" href="assets/responsive-review.css?v=a0b3134e0279"><link rel="stylesheet" href="assets/appearance.css?v=95b8e756d21d"><script src="assets/appearance.js?v=790373a5f9ad" defer></script><script src="assets/card-interactions.js?v=e657c2d2821b" defer></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
@@ -21,9 +21,7 @@
     <p class="fig">FIG. 03</p>
     <h1>About <span class="heading-accent">me</span></h1>
     <p class="sub">Building software. Learning from real-world data.</p>
-    <p>I'm a Computing student at Queen's University in Kingston, Ontario, Canada, on the Arts and
-      Science Scholarship. The work I care about is where a model has to deal with messy real-world
-      signal rather than a clean benchmark dataset.</p>
+    <p>I’m Keshav, a Computing student at Queen’s University in Kingston, Ontario. My interests span applied machine learning, software engineering and computer vision.</p>
   </div>
 </header>
 
@@ -35,12 +33,13 @@
       <div class="rv d1"><h4>Certifications</h4><p>Harvard's CS50X (verified)<br>Azure AI Fundamentals (AZ-900)<br>USA Archery instructor</p></div>
       <div class="rv d2"><h4>Web &amp; infra</h4><p>Flask · React<br>SQLAlchemy · Postgres · SQLite<br>Supabase · Render · Vercel<br>Git &amp; GitHub</p></div>
       <div class="rv d3"><h4>Languages</h4><p><span class="lead">Python</span> — primary<br>JavaScript · SQL<br>Java · C · C#<br>HTML · CSS</p></div>
+      <div class="rv d4"><h4>Archery</h4><p><strong>National &amp; international competition</strong><br>Olympic recurve archery<br>Technique and video-based form analysis<br><strong>Recurve archery coaching</strong></p></div>
     </div>
     <p class="note rv">Listed by what I've built with, not by self-assessed proficiency.</p>
   </div>
 </section>
 
-<section>
+<section id="experience">
   <div class="wrap">
     <div class="head"><h2>Experience</h2><span class="fig">FIG. 05</span></div>
     <div class="exp">
@@ -64,9 +63,9 @@
           <h3>Applied HCI/AI Research — STRAIGHT</h3>
           <p class="org">With Tiannu Zhang and Chang Xiao, Boston University · Accepted as a poster at ACM UIST</p>
           <ul>
-            <li>Co-developed a form-segmentation pipeline reaching <b>98% phase-detection accuracy</b>, including on low-resolution footage and dummy training aids.</li>
-            <li>Ran feature selection over 100+ pose features to isolate the 15 predictive variables, across 500+ practice points.</li>
-            <li>Built a random-forest shot-phase model at <b>87% accuracy within 10 frames</b>.</li>
+            <li><b>Applied computer vision:</b> gained experience turning raw archery footage into a repeatable pipeline for shot-phase detection, pose estimation and movement analysis.</li>
+            <li><b>Feature selection and model evaluation:</b> learned to identify useful signals among many pose measurements and evaluate phase models against imperfect, real-world video.</li>
+            <li><b>Research collaboration and communication:</b> worked with Boston University researchers to connect technical measurements with coaching feedback and contribute to an ACM UIST research poster.</li>
           </ul>
         </div>
       </article>
@@ -76,9 +75,10 @@
           <h3>Full-Stack Web Development and Game Design in XR</h3>
           <p class="org">Independent · schema design, auth, deployment, and real production debugging</p>
           <ul>
-            <li>Designed and shipped three applications end to end: a full-stack study-group matcher (Flask, React, Postgres) deployed as two hosted services, a resume-review tool with client-side PDF rendering (Flask, SQLite), and a VR combat game (Unity, C#) built with a partner.</li>
-            <li>Handled the full stack on each: schema design, authentication and sessions, deployment, and real production issues — cross-site cookie failures, a stale database migration, client-side rendering performance.</li>
-            <li>Range ran from conventional web development to real-time 3D/XR game logic, with every project shipped as a working demo rather than left as a prototype.</li>
+            <li><b>End-to-end delivery — QStudy:</b> gained experience connecting a Flask backend, React interface, database schema and REST API, then deploying the frontend and backend as separate services.</li>
+            <li><b>Production debugging — QStudy:</b> learned to trace cross-site session-cookie failures and database migration problems that did not appear in local development.</li>
+            <li><b>Browser/API integration — SwipeHire:</b> gained practice combining in-browser PDF rendering with a small JSON API and persistent review decisions.</li>
+            <li><b>Real-time interaction design — Silent Sword:</b> worked with a partner on collision detection, enemy behaviour and XR controls in Unity and C#.</li>
           </ul>
         </div>
       </article>
@@ -88,10 +88,10 @@
           <h3>Private Archery &amp;<br>Assistant JOAD Coach</h3>
           <p class="org">Independent &amp; XSPOT Archery · Certified USA Level 2 Instructor</p>
           <ul>
-            <li>Approximately <b>doubled outdoor scoring performance</b> using video analysis and structured training plans.</li>
-            <li>Coached a beginner athlete to become the <b>top-ranked archer in the tri-state region</b> and win bronze at nationals.</li>
-            <li>As Assistant JOAD Development Coach at XSPOT Archery, coordinated with the head coach on athlete progression, evaluated body mechanics, and <b>trained 5+ archers</b>.</li>
-            <li>Taught <b>50+ lessons</b>; certified through USA Archery in safety protocols, range setup, and instruction.</li>
+            <li><b>Coaching communication:</b> learned to turn observations from video and live practice into specific drills and feedback suited to each athlete.</li>
+            <li><b>Individual progression planning:</b> gained experience adapting practice and tracking performance across repeated private and JOAD sessions.</li>
+            <li><b>Session delivery and safety:</b> delivered 50+ lessons while applying USA Archery instructor training in safe range setup and instruction.</li>
+            <li><b>Collaborative athlete development:</b> coordinated with the XSPOT Archery head coach on athlete progression, body mechanics and training for 5+ athletes.</li>
           </ul>
         </div>
       </article>
@@ -99,32 +99,14 @@
   </div>
 </section>
 
-<section>
+<section aria-labelledby="approach-title">
   <div class="wrap">
+    <div class="head"><h2 id="approach-title">How I approach the work</h2></div>
     <div class="about">
       <div>
-        <p class="lede rv">I write <b>mostly Python</b>. It's where I'm quickest and where nearly
-          all of my machine-learning work lives. JavaScript and SQL are the other two I use
-          regularly, mainly for the web apps below.</p>
-        <p class="lede rv">The direction I want to go is <b>AI and machine learning</b>, and
-          specifically applied computer vision. I've now done one real research project end to end,
-          and it confirmed the thing I suspected: the hard part is rarely the model. It's getting
-          usable signal out of imperfect input, deciding what's actually worth measuring, and not
-          needing a labelled dataset you can't afford to produce.</p>
-        <p class="lede rv d1">That project came out of archery. I shot competitively from 2021,
-          including for Canada at a couple of international events, and I coach now. That means
-          a lot of evenings watching other people's form on video and telling them what to change.
-          Most of what a coach does at that level is pattern recognition over repeated motion,
-          which is a machine-learning problem wearing a tracksuit.</p>
-        <p class="lede rv d1">So I worked on <b>STRAIGHT</b> with two researchers at Boston
-          University. It reads a practice clip, detects the shot phase, estimates pose, and scores
-          each shot against the archer's own prior attempts rather than a textbook ideal. It was
-          <b>accepted as a poster at ACM UIST</b>.</p>
-        <p class="lede rv d2">Next I want more ML depth and more people to build it with: bigger
-          datasets, harder problems, and a team rather than a solo repo.</p>
-        <p class="lede rv d2">I'm looking for <b>software engineering internships and research
-          positions</b>, particularly anything touching computer vision, applied ML, or
-          human-computer interaction.</p>
+        <p class="lede rv">I’m most interested in work where useful information has to be recovered from imperfect inputs. Applied computer vision has made that practical: deciding what to measure matters as much as choosing a model.</p>
+        <p class="lede rv">Competitive archery and coaching brought me to that problem. Watching movement repeatedly helped connect an athlete’s questions with the possibilities of pose estimation.</p>
+        <p class="lede rv">I want to deepen that work with larger datasets, harder problems and people who approach them from different perspectives.</p>
       </div>
       <div class="rv d1">
       <figure class="portrait">
@@ -133,13 +115,9 @@
         <figcaption>Keshav Kumar.</figcaption>
       </figure>
       <ul class="facts">
-        <li><span class="lb">School</span><span>Queen's University, Kingston, ON, Canada<br>B.Comp (Honours), expected 2030</span></li>
-        <li><span class="lb">Award</span><span>Arts and Science Scholarship<br>$25,000 × 4 years</span></li>
-        <li><span class="lb">Main language</span><span>Python</span></li>
-        <li><span class="lb">Direction</span><span>AI / machine learning<br>Applied computer vision</span></li>
-        <li><span class="lb">Published</span><span>STRAIGHT — poster,<br>accepted at ACM UIST</span></li>
-        <li><span class="lb">Sport</span><span>Competitive recurve archery<br>2021&ndash;present; coaching since 2025</span></li>
-        <li><span class="lb">Seeking</span><span>SWE internships<br>ML research positions</span></li>
+        <li><span class="lb">Degree</span><span>Bachelor of Computing (Honours)<br>Expected 2030</span></li>
+        <li><span class="lb">Scholarship</span><span>Arts and Science Scholarship<br>$25,000 × 4 years</span></li>
+        <li><span class="lb">Beyond code</span><span>Competitive recurve archery<br>Coaching</span></li>
       </ul>
       </div>
     </div>
