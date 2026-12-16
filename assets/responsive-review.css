@@ -82,3 +82,12 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 .mast{padding-inline:max(var(--gut),calc((100% - 1180px)/2))}
 .portfolio-tagline{font-size:clamp(18px,4.8vw,26px);font-weight:400;line-height:1.4;letter-spacing:-.02em;margin:0;white-space:nowrap}
 .photoband{width:min(1180px,calc(100% - 2 * var(--gut)));margin-inline:auto}
+
+/* Let the overview description wrap against the full content width. */
+.mast-mid{width:100%;max-width:none}.mast .thesis{width:100%;max-width:none}
+
+/* Compact single-line portfolio statement; reverse the headline/tagline colours. */
+.mast .portfolio-headline{font-size:clamp(12px,3.65vw,38px);width:100%;max-width:none;white-space:nowrap;color:#a1b6ff;line-height:1.2}
+.mast .portfolio-tagline{font-size:clamp(10px,2.2vw,13px);width:100%;max-width:none;white-space:nowrap;color:var(--bone)}
+:root[data-theme=light] .mast .portfolio-headline{color:#234edb}
+:root[data-theme=light] .mast .portfolio-tagline{color:var(--ink)}
