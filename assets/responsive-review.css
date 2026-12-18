@@ -166,3 +166,26 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
  .portfolio-footer .portfolio-contact a span+span{font-size:9px;line-height:1.45;letter-spacing:-.2px}
  :root[data-theme=light] .portfolio-footer .portfolio-contact a:nth-child(odd){border-color:#c3cbd4}
 }
+
+/* A brief evidence overview before the detailed project write-ups. */
+.engineering-overview{padding-block:22px 6px}.engineering-overview>.wrap{padding-block:0}
+.engineering-overview h2{font-size:clamp(19px,2vw,24px);line-height:1.3;margin:0 0 14px;letter-spacing:-.02em}
+.engineering-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.engineering-grid article{min-width:0;border-top:2px solid var(--gold-ink);padding-top:12px;display:flex;flex-direction:column}
+.engineering-grid h3{font-size:16px;line-height:1.4;color:var(--heading-accent);margin:0 0 7px}
+.engineering-grid p{font-size:13px;line-height:1.65;color:var(--ink-2);margin:0 0 6px}
+.engineering-grid a{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:12px;color:var(--ink);text-underline-offset:4px}
+.engineering-grid article>a,.engineering-evidence-links{margin-top:auto}
+.engineering-evidence-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.engineering-grid a span{color:var(--gold-ink)}
+.engineering-grid a:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
+.proj article[id]{scroll-margin-top:95px}
+@media(max-width:767px){.engineering-grid{grid-template-columns:minmax(0,1fr);gap:12px}.engineering-grid article{padding-top:10px}.engineering-grid p{margin-bottom:0}.engineering-overview{padding-top:20px}}
+
+/* Engineering summaries share the Skills/Footage interaction treatment. */
+.engineering-grid article{position:relative;border-top-color:transparent;padding-inline:12px;background:var(--paper);transition:background .2s ease;touch-action:pan-y}
+.engineering-grid article::before{content:"";position:absolute;top:-2px;left:0;right:0;height:2px;background:var(--gold-ink);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;pointer-events:none}
+.engineering-grid article.is-interaction-active,.engineering-grid article:has(:focus-visible){background:var(--plate)}
+.engineering-grid article.is-interaction-active::before,.engineering-grid article:has(:focus-visible)::before{transform:scaleX(1)}
+@media(hover:hover){.engineering-grid article:hover{background:var(--plate)}.engineering-grid article:hover::before{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.engineering-grid article,.engineering-grid article::before{transition:none}}

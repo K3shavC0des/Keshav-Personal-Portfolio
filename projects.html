@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Projects — Keshav Kumar</title>
 <meta name="description" content="Four projects built end to end: STRAIGHT, QStudy, SwipeHire and Silent Sword.">
-<link rel="stylesheet" href="assets/site.css?v=4ee4afd87861">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/theme-menu.css?v=a1514798d8ea">
-<script src="assets/responsive-review.js?v=b6b839af6fdc" defer></script>
-<link rel="stylesheet" href="assets/responsive-review.css?v=04fa85d73527"><link rel="stylesheet" href="assets/appearance.css?v=0a45b902d541"><script src="assets/appearance.js?v=46135ed278a5" defer></script></head>
+<script src="assets/responsive-review.js" defer></script>
+<link rel="stylesheet" href="assets/responsive-review.css?v=f33718314d96"><link rel="stylesheet" href="assets/appearance.css"><script src="assets/appearance.js" defer></script><script src="assets/card-interactions.js?v=65fc2166228b" defer></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
@@ -19,9 +19,32 @@
   <div class="in">
     <p class="fig">FIG. 11 — PROJECTS</p>
     <h1 class="projects-heading">Projects you can explore. <span class="heading-accent">Engineering you can inspect.</span></h1>
-    <p>Working applications, research, and XR projects. Start with a live demo, then read the problem, implementation, and engineering decisions.</p>
+    <p>Working applications, research, and XR projects. Get a quick view of my engineering experience, then inspect each project’s implementation, decisions and contribution.</p>
   </div>
 </header>
+
+<section class="engineering-overview" aria-labelledby="engineering-overview-title">
+  <div class="wrap">
+    <h2 id="engineering-overview-title">Engineering at a glance</h2>
+    <div class="engineering-grid">
+      <article>
+        <h3>Data pipelines &amp; APIs</h3>
+        <p>Built SARView’s Python processing pipeline; co-developed Node.js APIs and a deployed mapping dashboard.</p>
+        <a href="#sarview">SARView <span aria-hidden="true">↓</span></a>
+      </article>
+      <article>
+        <h3>Full-stack applications</h3>
+        <p>QStudy combines Flask, React and PostgreSQL with session authentication and REST APIs.</p>
+        <a href="#qstudy">QStudy <span aria-hidden="true">↓</span></a>
+      </article>
+      <article>
+        <h3>Interactive systems</h3>
+        <p>Browser-based résumé review in SwipeHire; Unity and C# VR combat built with a partner in Silent Sword.</p>
+        <div class="engineering-evidence-links"><a href="#swipehire">SwipeHire <span aria-hidden="true">↓</span></a><a href="#silent-sword">Silent Sword <span aria-hidden="true">↓</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -81,7 +104,7 @@
         </div>
       </article>
 
-      <article class="rv d1">
+      <article class="rv d1" id="qstudy">
         <div class="side"><span class="nm">QSTUDY</span><span class="yr">2026</span></div>
         <div>
           <h3>Study-group matching for university students</h3>
@@ -130,7 +153,7 @@
         </div>
       </article>
 
-      <article class="rv d3">
+      <article class="rv d3" id="swipehire">
         <div class="side"><span class="nm">SWIPEHIRE</span><span class="yr">2025</span></div>
         <div>
           <h3>Resume review, turned into a swipe deck</h3>
@@ -172,6 +195,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=ea5696ed80bd"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

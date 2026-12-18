@@ -1,6 +1,6 @@
 // One interaction model for skill groups, footage links, and dynamically rendered apps.
 (()=>{
- const selector='.skills>div,.films>a,.card';
+ const selector='.skills>div,.films>a,.card,.engineering-grid article';
  const all=()=>[...document.querySelectorAll(selector)];
  const nearest=target=>target instanceof Element?target.closest(selector):null;
  let point=null,origin=null,frame=0,suppressClick=false;
