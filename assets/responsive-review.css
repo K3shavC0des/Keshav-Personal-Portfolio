@@ -52,7 +52,7 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 /* Footer messages wrap only when the actual available width requires it. */
 :is(.portfolio-footer,.footer,.sarview-footer) .review-footer-callout{width:100%;max-width:none;white-space:normal;text-wrap:wrap;text-align:center}.portfolio-footer .colo-grid>div:first-child{width:100%;max-width:none}
 .project-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 20px}.project-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--plate);color:var(--ink);font:600 13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none;text-align:center}.project-action[href]:hover{border-color:var(--gold-ink);background:var(--plate);text-decoration:underline;text-underline-offset:4px}.project-action:disabled{background:transparent;color:var(--ink-2);border-style:dashed;cursor:not-allowed}.project-action:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}.exp li{line-height:1.7}.exp li b{color:var(--ink);font-weight:700}@media(min-width:1000px){.project-actions{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.project-status{font-size:12px;color:var(--ink-2);margin:-8px 0 20px}
+.project-status{font-size:12px;line-height:1.6;color:var(--ink-2);margin:10px 0 18px}
 
 /* Navigation shares the Skills/Video Footage surface and full-width top rule. */
 :root{--menu-rule:#ffd400;--menu-surface:#17222d}:root[data-theme=light]{--menu-rule:#7a6000;--menu-surface:#fff}
@@ -189,3 +189,16 @@ section{padding:32px var(--gut)}section>.wrap{padding-block:0}.head h2{white-spa
 .engineering-grid article.is-interaction-active::before,.engineering-grid article:has(:focus-visible)::before{transform:scaleX(1)}
 @media(hover:hover){.engineering-grid article:hover{background:var(--plate)}.engineering-grid article:hover::before{transform:scaleX(1)}}
 @media(prefers-reduced-motion:reduce){.engineering-grid article,.engineering-grid article::before{transition:none}}
+
+/* Extend each summary's primary project link over its entire surface. */
+.engineering-grid article>a::after,.engineering-evidence-links>a:first-child::after{content:"";position:absolute;inset:0;z-index:1}
+.engineering-evidence-links>a:not(:first-child){position:relative;z-index:2}
+.engineering-grid article{cursor:pointer}
+
+/* Match the bold saffron contribution heading used in app details. */
+.proj dt.contribution-title{font-family:inherit;font-size:16px;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;color:#d47725}
+:root[data-theme=light] .proj dt.contribution-title{color:#9b430c}
+
+/* Poster status shares the regular-weight contribution highlight. */
+.project-status{color:#d47725;font-weight:400}
+:root[data-theme=light] .project-status{color:#9b430c}
